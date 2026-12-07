@@ -1,0 +1,7 @@
+mkdir exp1
+cd exp 1
+git init
+echo "file">file.txt
+git status
+ls
+git commit -m "intial commit"
